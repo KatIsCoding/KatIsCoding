@@ -12,7 +12,7 @@
 
 ---
 
-### <img src="https://media.giphy.com/media/3o7TKr3qXv5qU8n5gA/giphy.gif" width="28"/> What I'm about
+### <img src="https://i.giphy.com/3o7TKr3qXv5qU8n5gA.gif" width="28"/> What I'm about
 
 I really enjoy writting performant and reliable systems, researching the query roundtrips and optimizing for speed while maintaining stability. i've been doing this for a decade by my self in which 6+ years are included as professional experience, most of it on tiny teams where I've owned my code end-to-end, an environmnet I thrive in
 
@@ -30,7 +30,7 @@ I really enjoy writting performant and reliable systems, researching the query r
 
 <br/>
 
-### <img src="https://media.giphy.com/media/LnQjpWaH8f8SogBClO/giphy.gif" width="28"/> What I'm doing right now
+### <img src="https://i.giphy.com/LnQjpWaH8f8SogBClO.gif" width="28"/> What I'm doing right now
 
 ```text
 ▸ role    python technical services @ medrio
